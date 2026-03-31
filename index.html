@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pathfinding Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Pathfinding Visualizer 🔥</h1>
+
+  <div class="controls">
+    <button onclick="setMode('wall')">Add Walls</button>
+    <button onclick="setMode('start')">Set Start</button>
+    <button onclick="setMode('end')">Set End</button>
+    <button onclick="runDijkstra()">Run Dijkstra</button>
+    <button onclick="clearGrid()">Reset</button>
+  </div>
+
+  <div id="grid"></div>
+
+  <p id="output">Click to create walls or set start/end nodes</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
