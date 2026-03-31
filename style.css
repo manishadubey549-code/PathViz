@@ -1,0 +1,48 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #f5f6fa;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #273c75;
+  color: white;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(20, 25px);
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.cell {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #dcdde1;
+}
+
+.wall {
+  background: black;
+}
+
+.start {
+  background: green;
+}
+
+.end {
+  background: red;
+}
+
+.visited {
+  background: #74b9ff;
+}
+
+.path {
+  background: yellow;
+}
